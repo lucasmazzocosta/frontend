@@ -1,0 +1,87 @@
+.fundo-texto-nav:hover{
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+.linha-dois{
+    margin-top: 40px;
+    padding: 70px;
+    background-color: #000000;
+}
+
+.div-linha-dois{
+    text-align: center;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.botao-div-linha-dois{
+    text-align: center;
+}
+
+.linha-tres{
+    padding: 70px;
+    background-color: yellow;
+}
+
+.div-linha-tres{
+    text-align: center;
+    background-color: yellow;
+    color: #000000;
+}
+
+.div-img-linha-tres{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.linha-quatro{
+    display: flex;
+}
+
+.div-linha-quatro{
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+}
+
+.linha-cinco{
+    display: flex;
+    background-color: #000000;
+}
+
+.div-img-linha-cinco{
+    padding: 90px;
+}
+
+.div-linha-cinco{
+    text-align: center;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 150px;
+
+}
+
+.linha-seis{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 90px;
+}
+
+.linha-sete{
+    background-color: yellow;
+    padding: 90px;
+    /* display: flex;
+    justify-content: space-evenly; */
+}
+
+.text-linha-sete{
+    text-align: center;
+}
+
+.linha-oito{
+    background-color: blue;
+    margin-top: 20px;
+}
